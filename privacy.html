@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informativa sulla privacy — JarvisNode Health</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1f2328; }
+    h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+    p, li { color: #24292f; }
+    a { color: #0969da; }
+    .meta { color: #57606a; font-size: 0.9rem; margin-bottom: 1.75rem; }
+  </style>
+</head>
+<body>
+  <h1>Informativa sulla privacy — JarvisNode Health</h1>
+  <p class="meta">Ultimo aggiornamento: 28 dicembre 2026</p>
+
+  <h2>1. Natura del servizio e ambito di utilizzo</h2>
+  <p><strong>JarvisNode Health</strong> è un connettore personale e non commerciale per Microsoft 365, configurato per l'uso esclusivo dell'operatore autorizzato. L'accesso al servizio è protetto da autenticazione delegata (OAuth 2.0 / Microsoft Entra ID) e ristretto a un'identità autorizzata esplicitamente configurata.</p>
+
+  <h2>2. Funzionalità esposta</h2>
+  <p>Il connettore espone unicamente l'operazione in sola lettura <code>jarvis_get_health</code>, che restituisce informazioni tecniche sanitizzate sullo stato operativo del servizio (stato generale, marca temporale di valutazione, stato sintetico dei componenti di sistema e indicatori booleani/aggregati di prontezza operativa).</p>
+
+  <h2>3. Esclusione di dati clinici, dei pazienti e personali</h2>
+  <p>Il connettore <strong>non accede, non legge, non elabora e non trasmette</strong>:</p>
+  <ul>
+    <li>dati clinici, sanitari o identificativi di pazienti;</li>
+    <li>memorie personali, contesto familiare o contenuti di conversazioni archiviate;</li>
+    <li>credenziali utente, password Microsoft, file personali o comandi di controllo domestico.</li>
+  </ul>
+  <p>Il servizio non memorizza credenziali utente Microsoft sul runtime e valida i token di autorizzazione in ingresso utilizzando chiavi pubbliche del provider di identità.</p>
+
+  <h2>4. Trattamento minimo dei dati tecnici</h2>
+  <p>Per evadere una richiesta autenticata, il servizio verifica i metadati tecnici del token di autorizzazione presentati da Microsoft 365 (validità crittografica, emittente, destinatario, identificativo dell'identità autorizzata e ambito di autorizzazione richiesto) al solo fine di consentire o negare l'accesso all'operazione <code>jarvis_get_health</code>.</p>
+
+  <h2>5. Log tecnici e finalità</h2>
+  <p>Il servizio registra log tecnici sanitizzati ai soli fini di diagnostica operativa, sicurezza e tracciabilità delle chiamate. Tali log possono includere data e ora della richiesta, identificativo di correlazione tecnica, esito dell'autenticazione/autorizzazione, codice di stato HTTP, durata di elaborazione e un'impronta pseudonimizzata (hash troncato) dell'identificativo chiamante. I log non registrano token di accesso, password, intestazioni di autenticazione o dati clinici/personali.</p>
+  <p>La gestione e la rotazione dei log tecnici seguono la configurazione del sistema operativo ospitante gestito dall'operatore; il connettore non introduce database aggiuntivi né archiviazione dedicata dei contenuti delle richieste.</p>
+
+  <h2>6. Condivisione dei dati</h2>
+  <p>I dati tecnici restituiti dall'operazione <code>jarvis_get_health</code> vengono trasmessi esclusivamente alla sessione autenticata di Microsoft 365 Copilot che ha originato la richiesta. Non è prevista alcuna vendita, profilazione o condivisione con terze parti esterne.</p>
+
+  <h2>7. Contatti</h2>
+  <p>Sviluppatore e operatore: <a href="https://github.com/giuliovallone1-crypto">github.com/giuliovallone1-crypto</a></p>
+  <p><a href="./index.html">Torna all'indice</a> &middot; <a href="./terms.html">Condizioni d'utilizzo</a></p>
+</body>
+</html>
